@@ -1,0 +1,16 @@
+# datasets & archives
+dogs-vs-cats/
+men-vs-women/
+*.zip
+*.csv
+
+# notebook junk
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# misc folders you don't want
+Mah/
+Section3/
